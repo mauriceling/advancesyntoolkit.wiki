@@ -1,6 +1,6 @@
 AdvanceSyn Model (ASM) Specification is based on [INI file](https://en.wikipedia.org/wiki/INI_file), which is commonly used for software configuration. 
 
-In the simplest sense, a ASM file is a set of key-value pairs in the format of "`key : value`". For example, `ip_address : 100.0.0.1` means that the IP address (ip_address) is set to 100.0.0.1. For organization purposes, key-value pairs can be grouped into sections. In this case, each key within a section must be unique.
+In the simplest sense, a ASM file is a set of key-value pairs in the format of "`key : value`". For example, `ip_address : 100.0.0.1` means that the IP address (ip_address) is set to 100.0.0.1. The main thing to note is that key must be a single string (no spaces in between). For organization purposes, key-value pairs can be grouped into sections. In this case, each key within a section must be unique.
 
 Six sections are defined in ASM (Type 1):
 1. [Specification](#Specification): Defining the ASM version.
@@ -22,8 +22,23 @@ Written in ordinary differential equations (ODEs),
 In another words, coefficient `b` is a rate variable.
 
 ## <a name="Specification">Specification Section</a>
+Specification section is used to tell AdvanceSyn Toolkit what specification type or version this ASM file is written under. Yes, it is very likely that we will have different specification versions in future. For example,
+
+```
+[Specification]
+type: 1
+```
+
+defines this file as ASM specification type 1.
 
 ## <a name="Identifiers">Identifiers Section</a>
+Identifiers section is for the author(s) to put in descriptions and sp
+
+```
+[Identifiers]
+name: glycolysis
+author: Maurice Ling
+```
 
 ## <a name="Objects">Objects Section</a>
 
@@ -32,3 +47,5 @@ In another words, coefficient `b` is a rate variable.
 ## <a name="Variables">Variables Section</a>
 
 ## <a name="Reactions">Reactions Section</a>
+
+## Full Resulting Model
