@@ -19,7 +19,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 * [[Installing AdvanceSyn Toolkit]]
 * [[Overview of AdvanceSyn Toolkit]]
 * [[Tutorials]]
-    * [[Writing an AdvanceSyn Model Specification]]
+    * [[Writing an AdvanceSyn Model Specification (Type 1)]]
 * [[List of Models in Repository]]
 * [[List of Operations]]
     * [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
