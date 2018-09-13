@@ -17,6 +17,8 @@ Before we start, you will need to install AdvanceSyn Toolkit. There are 2 method
 1. Next, you will need to install Python programming platform on your computer / laptop. You will need Python 3.x, which can be downloaded [here](https://www.python.org/downloads/). If you are using Windows, please remember to [set the path](https://www.tutorialspoint.com/python/python_environment.htm).
 1. We come to the last installation. AdvanceSyn Toolkit uses [**fire**](https://pypi.org/project/fire/). To do so, please launch command line (DOS prompt in Windows or Terminal in Mac OSX) and run this command `pip install fire`.
 
+To test your installation, 
+
 If you survive up to this step, **CONGRATULATIONS and lets have a drink**.
 ***
 
