@@ -22,5 +22,11 @@ Unless required by applicable law or agreed to in writing, software distributed 
     * [[Writing an AdvanceSyn Model Specification]]
 * [[List of Models in Repository]]
 * [[List of Operations]]
+    * [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
+    * [[readASM]]: Reads a AdvanceSyn model specification file and print out its details after internal processing (generally for diagnostic purposes).
+    * [[genODE]]: Generates an executable ODE model from a given model specification file.
+    * [[LSA]]: Performs local sensitivity using One Factor at a Time (OFAT) method.
+    * [[runODE]]: Runs / Executes a generated ODE model and write out the simulation results.
+    * [[senGen]]: Generates a series of AdvanceSyn models from a single AdvanceSyn model, in preparation for sensitivity analyses.
 * [[Studies using AdvanceSyn Toolkit]]
 * [[Developers and Contributors]]
