@@ -17,9 +17,12 @@ Before we start, you will need to install AdvanceSyn Toolkit. There are 2 method
 1. Next, you will need to install Python programming platform on your computer / laptop. You will need Python 3.x, which can be downloaded [here](https://www.python.org/downloads/). If you are using Windows, please remember to [set the path](https://www.tutorialspoint.com/python/python_environment.htm).
 1. We come to the last installation. AdvanceSyn Toolkit uses [**fire**](https://pypi.org/project/fire/). To do so, please launch command line (DOS prompt in Windows or Terminal in Mac OSX) and run this command `pip install fire`.
 
-To test your installation, 
+To test your installation:
+1. Launch command line
+1. Go to AdvanceSyn Toolkit folder within command line
+1. Execute `python astools.py systemdata`. 
 
-If you survive up to this step, **CONGRATULATIONS and lets have a drink**.
+If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
 ***
 
 # <a name="Installation-by-Cloning">Installation by Cloning</a>
@@ -28,4 +31,9 @@ If you survive up to this step, **CONGRATULATIONS and lets have a drink**.
 1. Next, you will need to install Python programming platform on your computer / laptop. You will need Python 3.x, which can be downloaded [here](https://www.python.org/downloads/). If you are using Windows, please remember to [set the path](https://www.tutorialspoint.com/python/python_environment.htm).
 1. We come to the last installation. AdvanceSyn Toolkit uses [**fire**](https://pypi.org/project/fire/). To do so, please launch command line (DOS prompt in Windows or Terminal in Mac OSX) and run this command `pip install fire`.
 
-If you survive up to this step, **CONGRATULATIONS and lets have a drink**.
+To test your installation:
+1. Launch command line
+1. Go to AdvanceSyn Toolkit folder within command line
+1. Execute `python astools.py systemdata`. 
+
+If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
