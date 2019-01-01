@@ -24,6 +24,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 * [[List of Operations]]
     * [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
     * [[readASM]]: Reads a AdvanceSyn model specification file and print out its details after internal processing (generally for diagnostic purposes).
+    * [[readASMFlux]]: Reads a AdvanceSyn model specification file and print out the fluxes (productions and usages) by  model objects.
     * [[genODE]]: Generates an executable ODE model from a given model specification file.
     * [[LSA]]: Performs local sensitivity using One Factor at a Time (OFAT) method.
     * [[runODE]]: Runs / Executes a generated ODE model and write out the simulation results.
