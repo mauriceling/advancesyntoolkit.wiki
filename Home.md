@@ -16,20 +16,20 @@ AdvanceSyn Toolkit is licensed under the Apache License, Version 2.0 (the "Licen
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
 ## Contents
-* [[Installing AdvanceSyn Toolkit]]
-* [[Overview of AdvanceSyn Toolkit]]
-* [[Tutorials]]
-    * [[Writing an AdvanceSyn Model Specification (Type 1)]]
-* [[List of Models in Repository]]
-* [[List of Operations]]
-    * [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
-    * [[genODE]]: Generates an executable ODE model from a given model specification file.
-    * [[LSA]]: Performs local sensitivity using One Factor at a Time (OFAT) method.
-    * [[mergeASM]]: Read multiple AdvanceSyn model specification files and merge them into a single AdvanceSyn model specification file.
-    * [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
-    * [[readmodel]]: Reads a model specification file and print out its details after internal processing (generally for diagnostic purposes).
-    * [[readflux]]: Reads a model specification file and print out the fluxes (productions and usages) by  model objects (generally for diagnostic purposes).
-    * [[runODE]]: Runs / Executes a generated ODE model and write out the simulation results.
-    * [[senGen]]: Generates a series of AdvanceSyn models from a single AdvanceSyn model, in preparation for sensitivity analyses.
-* [[Studies using AdvanceSyn Toolkit]]
-* [[Developers and Contributors]]
+1. [[Installing AdvanceSyn Toolkit]]
+1. [[Overview of AdvanceSyn Toolkit]]
+1. [[Tutorials]]
+    1. [[Writing an AdvanceSyn Model Specification (Type 1)]]
+1. [[List of Models in Repository]]
+1. [[List of Operations]]
+    1. [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
+    1. [[genODE]]: Generates an executable ODE model from a given model specification file.
+    1. [[LSA]]: Performs local sensitivity using One Factor at a Time (OFAT) method.
+    1. [[mergeASM]]: Read multiple AdvanceSyn model specification files and merge them into a single AdvanceSyn model specification file.
+    1. [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
+    1. [[readmodel]]: Reads a model specification file and print out its details after internal processing (generally for diagnostic purposes).
+    1. [[readflux]]: Reads a model specification file and print out the fluxes (productions and usages) by  model objects (generally for diagnostic purposes).
+    1. [[runODE]]: Runs / Executes a generated ODE model and write out the simulation results.
+    1. [[senGen]]: Generates a series of AdvanceSyn models from a single AdvanceSyn model, in preparation for sensitivity analyses.
+1. [[Studies using AdvanceSyn Toolkit]]
+1. [[Developers and Contributors]]
