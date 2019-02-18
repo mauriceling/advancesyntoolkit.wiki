@@ -22,11 +22,13 @@ Unless required by applicable law or agreed to in writing, software distributed 
     * [[Writing an AdvanceSyn Model Specification (Type 1)]]
 * [[List of Models in Repository]]
 * [[List of Operations]]
-    * [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
-    * [[readASM]]: Reads a AdvanceSyn model specification file and print out its details after internal processing (generally for diagnostic purposes).
-    * [[readASMFlux]]: Reads a AdvanceSyn model specification file and print out the fluxes (productions and usages) by  model objects.
+    * [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
     * [[genODE]]: Generates an executable ODE model from a given model specification file.
     * [[LSA]]: Performs local sensitivity using One Factor at a Time (OFAT) method.
+    * [[mergeASM]]: Read multiple AdvanceSyn model specification files and merge them into a single AdvanceSyn model specification file.
+    * [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
+    * [[readmodel]]: Reads a model specification file and print out its details after internal processing (generally for diagnostic purposes).
+    * [[readflux]]: Reads a model specification file and print out the fluxes (productions and usages) by  model objects (generally for diagnostic purposes).
     * [[runODE]]: Runs / Executes a generated ODE model and write out the simulation results.
     * [[senGen]]: Generates a series of AdvanceSyn models from a single AdvanceSyn model, in preparation for sensitivity analyses.
 * [[Studies using AdvanceSyn Toolkit]]
