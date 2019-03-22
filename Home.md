@@ -36,5 +36,6 @@ Unless required by applicable law or agreed to in writing, software distributed 
 1. List of Non-Native Operations: Cameo
     1. [[cameo-fba]]: Simulate a model using Flux Balance Analysis.
     1. [[cameo-pfba]]: Simulate a model using Parsimonious Flux Balance Analysis.
+    1. [[cameo-rxn]]: List out the reactions, with upper and lower bounds, in a model.
 1. [[Studies using AdvanceSyn Toolkit]]
 1. [[Developers and Contributors]]
