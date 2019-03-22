@@ -21,7 +21,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 1. [[Tutorials]]
     1. [[Writing an AdvanceSyn Model Specification (Type 1)]]
 1. [[List of Models in Repository]]
-1. [[List of Native Operations]]
+1. List of Native Operations
     1. [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
     1. [[genNetwork]]: Read the AdvanceSyn model specification file(s) and generate a network / reaction visualization file.
     1. [[genODE]]: Generates an executable ODE model from a given model specification file.
@@ -33,5 +33,8 @@ Unless required by applicable law or agreed to in writing, software distributed 
     1. [[readflux]]: Reads a model specification file and print out the fluxes (productions and usages) by  model objects (generally for diagnostic purposes).
     1. [[runODE]]: Runs / Executes a generated ODE model and write out the simulation results.
     1. [[senGen]]: Generates a series of AdvanceSyn models from a single AdvanceSyn model, in preparation for sensitivity analyses.
+1. List of Non-Native Operations: Cameo
+    1. [[cameo-fba]]: Simulate a model using Flux Balance Analysis.
+    1. [[cameo-pfba]]: Simulate a model using Parsimonious Flux Balance Analysis.
 1. [[Studies using AdvanceSyn Toolkit]]
 1. [[Developers and Contributors]]
