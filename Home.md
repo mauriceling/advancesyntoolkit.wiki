@@ -25,6 +25,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
     1. [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
     1. [[genNetwork]]: Read the AdvanceSyn model specification file(s) and generate a network / reaction visualization file.
     1. [[genODE]]: Generates an executable ODE model from a given model specification file.
+    1. [[installdep]]: Install external tools and dependencies.
     1. [[LSA]]: Performs local sensitivity using One Factor at a Time (OFAT) method.
     1. [[mergeASM]]: Read multiple AdvanceSyn model specification files and merge them into a single AdvanceSyn model specification file.
     1. [[printASM]]: Reads a AdvanceSyn model specification file and print out its details after before processing (generally for diagnostic purposes).
