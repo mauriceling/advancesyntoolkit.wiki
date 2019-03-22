@@ -21,7 +21,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 1. [[Tutorials]]
     1. [[Writing an AdvanceSyn Model Specification (Type 1)]]
 1. [[List of Models in Repository]]
-1. [[List of Operations]]
+1. [[List of Native Operations]]
     1. [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
     1. [[genNetwork]]: Read the AdvanceSyn model specification file(s) and generate a network / reaction visualization file.
     1. [[genODE]]: Generates an executable ODE model from a given model specification file.
