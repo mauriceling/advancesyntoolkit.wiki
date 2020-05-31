@@ -12,16 +12,16 @@ where `[option]` can be
 ```
 python astools.py mergeASM \
     --prefix=exp \
-    --modelfile=models/asm/glycolysis.modelspec;models/asm/RFPproduction.modelspec \
-    --outputfile=models/asm/glycolysis_RFP.modelspec
+    --modelfile=models/asm/glycolysis.modelspec;models/asm/ppp.modelspec \
+    --outputfile=models/asm/glycolysis_ppp.modelspec
 ```
 
 **Working example:**
 ```
-D:\Dropbox\MyProjects\astoolkit>python astools.py mergeASM --prefix=exp --modelfile=models/asm/glycolysis.modelspec;models/asm/RFPproduction.modelspec --outputfile=models/asm/glycolysis_RFP.modelspec
+D:\Dropbox\MyProjects\astoolkit>python astools.py mergeASM --prefix=exp --modelfile=models/asm/glycolysis.modelspec;models/asm/ppp.modelspec --outputfile=models/asm/glycolysis_ppp.modelspec
 Input Model File(s) ...
 ASM Model File 1: D:\Dropbox\MyProjects\astoolkit\models\asm\glycolysis.modelspec
-ASM Model File 2: D:\Dropbox\MyProjects\astoolkit\models\asm\RFPproduction.modelspec
+ASM Model File 2: D:\Dropbox\MyProjects\astoolkit\models\asm\ppp.modelspec
 
 Renaming / Renumbering Reactions in Specification 1
   Specification 1: e1.rna --> exp1
@@ -39,20 +39,18 @@ Renaming / Renumbering Reactions in Specification 1
 
 Renaming / Renumbering Reactions in Specification 2
   Specification 2: r1 --> exp13
-  Specification 2: r2 --> exp14
-  Specification 2: r3 --> exp15
 
 Merge Specifications ...
 Numbers of Identifiers = 2, 2
 ... Total Numbers of Identifiers = 4
-Numbers of Objects = 29, 4
-... Total Numbers of Objects = 33
-Numbers of Initials = 29, 4
-... Total Numbers of Initials = 33
-Numbers of Variables = 22, 8
-... Total Numbers of Variables = 30
-Numbers of Reactions = 12, 3
-... Total Numbers of Reactions = 15
+Numbers of Objects = 29, 5
+... Total Numbers of Objects = 34
+Numbers of Initials = 29, 5
+... Total Numbers of Initials = 34
+Numbers of Variables = 22, 2
+... Total Numbers of Variables = 24
+Numbers of Reactions = 12, 1
+... Total Numbers of Reactions = 13
 
-Output AdvanceSyn Model Specification File: D:\Dropbox\MyProjects\astoolkit\models\asm\glycolysis_RFP.modelspec
+Output AdvanceSyn Model Specification File: D:\Dropbox\MyProjects\astoolkit\models\asm\glycolysis_ppp.modelspec
 ```
