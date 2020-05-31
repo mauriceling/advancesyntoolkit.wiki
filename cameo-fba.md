@@ -14,7 +14,7 @@ python astools.py cameo-fba --model=iJO1366 --result_type=objective
 
 **Working example:**
 ```
- D:\Dropbox\MyProjects\astoolkit>python astools.py cameo-fba --model=iJO1366 --result_type=objective
+D:\Dropbox\MyProjects\astoolkit>python astools.py cameo-fba --model=iJO1366 --result_type=objective
 C:\Users\mauri\.conda\envs\py37\lib\site-packages\cameo\visualization\plotting\__init__.py:52 UserWarning: Cannot import any plotting library. Please install one of 'plotly', 'bokeh' or 'ggplot' if you want to use any plotting function.
 
 This operation uses Cameo (https://github.com/biosustain/cameo). If you used it in your study, please cite: Cardoso, J.G., Jensen, K., Lieven, C., Lærke Hansen, A.S., Galkina, S., Beber, M., Ozdemir, E., Herrgård, M.J., Redestig, H. and Sonnenschein, N., 2018. Cameo: a Python library for computer aided metabolic engineering and optimization of cell factories. ACS synthetic biology, 7(4), pp.1163-1166.
