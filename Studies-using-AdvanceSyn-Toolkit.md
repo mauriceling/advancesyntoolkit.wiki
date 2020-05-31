@@ -1,0 +1,1 @@
+1. Chang, ED, Ling, MHT. 2019. [Explaining Monod in Terms of Escherichia coli Metabolism.](https://www.actascientific.com/ASMI/pdf/ASMI-02-0336.pdf) Acta Scientific Microbiology 2(9): 66-71.
