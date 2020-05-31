@@ -7,7 +7,7 @@ pFBA reference: Lewis, N.E., Hixson, K.K., Conrad, T.M., Lerman, J.A., Charusant
 where `[option]` can be 
 
 * `model`: Model acceptable by Cameo (see http://cameo.bio/02-import-models.html).
-* `change`: String to define medium change(s). Each change is defined as <compound ID>:<new value>. For example, EX_o2_e,0 will represent anaerobic condition. Multiple changes are delimited using semicolon.
+* `change`: String to define medium change(s). Each change is defined as `<compound ID>:<new value>`. For example, EX_o2_e,0 will represent anaerobic condition. Multiple changes are delimited using semicolon.
 * `result_type`: Type of result to give. Allowable types are objective (objective value from FBA) or flux (table of fluxes). Default value = objective.
 
 **For example:** 
