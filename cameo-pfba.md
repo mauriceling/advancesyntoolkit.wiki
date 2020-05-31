@@ -1,4 +1,4 @@
-**Synopsis:** simulate a model using Parsimonious Flux Balance Analysis (pFBA), with Cameo.
+**Synopsis:** Simulate a model using Parsimonious Flux Balance Analysis (pFBA), with Cameo.
 
 pFBA reference: Lewis, N.E., Hixson, K.K., Conrad, T.M., Lerman, J.A., Charusanti, P., Polpitiya, A.D., Adkins, J.N., Schramm, G., Purvine, S.O., Lopez‐Ferrer, D. and Weitz, K.K., 2010. Omic data from evolved E. coli are consistent with computed optimal growth from genome‐scale models. Molecular Systems Biology, 6(1):390. http://www.ncbi.nlm.nih.gov/pubmed/20664636
 
