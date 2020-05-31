@@ -7,7 +7,7 @@ pFBA reference: Lewis, N.E., Hixson, K.K., Conrad, T.M., Lerman, J.A., Charusant
 where `[option]` can be 
 
 * `model`: Model acceptable by Cameo (see http://cameo.bio/02-import-models.html).
-* `mutation`: String to define mutation(s). Each mutation is defined as <reaction ID>:<upper bound>:<lower bound>. For example, RBFK,0,0 will represent a knock out. Multiple mutations are delimited using semicolon.
+* `mutation`: String to define mutation(s). Each mutation is defined as `<reaction ID>:<upper bound>:<lower bound>`. For example, RBFK,0,0 will represent a knock out. Multiple mutations are delimited using semicolon.
 * `result_type`: Type of result to give. Allowable types are objective (objective value from FBA) or flux (table of fluxes). Default value = objective.
 
 **For example:** 
