@@ -35,7 +35,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
     1. [[senGen]]: Generates a series of AdvanceSyn models from a single AdvanceSyn model, in preparation for sensitivity analyses.
 1. List of Non-Native Operations: Cameo
     1. [[cameo-fba]]: Simulate a model using Flux Balance Analysis.
-    1. [[cameo-medium-cpd]]: List the medium components in a model.
+    1. [[cameo-medium-cpds]]: List the medium components in a model.
     1. [[cameo-medium-fba]]: Simulate a model after medium change(s) using Flux Balance Analysis.
     1. [[cameo-medium-pfba]]: Simulate a model after medium change(s) using Parsimonious Flux Balance Analysis.
     1. [[cameo-mutant-fba]]: Simulate a model after mutation(s) using Flux Balance Analysis.
