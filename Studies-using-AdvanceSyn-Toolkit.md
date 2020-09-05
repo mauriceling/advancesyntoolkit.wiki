@@ -1,1 +1,3 @@
 1. Chang, ED, Ling, MHT. 2019. [Explaining Monod in Terms of Escherichia coli Metabolism.](https://www.actascientific.com/ASMI/pdf/ASMI-02-0336.pdf) Acta Scientific Microbiology 2(9): 66-71.
+
+1. Cheong, KC, Hon, RYH, Sander, CJ, Ang, IZL, Foong, JH, Ling, MHT. 2020. [A Simulation Study on the Effects of Media Composition on the Growth Rate of Escherichia coli MG1655 using iAF1260 Model.](https://www.actascientific.com/ASMI/pdf/ASMI-03-0651.pdf) Acta Scientific Microbiology 3(8): 40-44.
