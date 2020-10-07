@@ -18,7 +18,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
 ## Contents
 1. [[Installing AdvanceSyn Toolkit]]
 1. [[Overview of AdvanceSyn Toolkit]]
-1. [[Tutorials]]
+1. Tutorials
     1. [[Writing an AdvanceSyn Model Specification (Type 1)]]
 1. [[List of Models in Repository]]
 1. List of Native Operations
