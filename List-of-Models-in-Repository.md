@@ -1,0 +1,1 @@
+1. [UniKin1.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/UniKin1.modelspec) - Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model. Acta Scientific Microbiology 3(10): 04-08.
