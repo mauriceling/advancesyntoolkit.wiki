@@ -10,6 +10,10 @@ Modelling and simulation play an increasing role in [Systems Science](https://en
 1. It aims to be a model converter between different modelling languages, and enables merger of small models into larger models. 
 1. It aims to be a platform in which other modelling and simulation tools can be linked and aggregated for inter-operability and workflow development. 
 
+
+## Citation
+If you use AdvanceSyn Toolkit in your work, please cite the following:
+
 ## License
 AdvanceSyn Toolkit is licensed under the Apache License, Version 2.0 (the "License") for **academic and not-for-profit use only**; commercial and/or for profit use(s) is/are **not** licensed under the License and requires a separate commercial license from the copyright owner (AdvanceSyn Private Limited); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
 
