@@ -20,6 +20,9 @@ Unless required by applicable law or agreed to in writing, software distributed 
 1. [[Overview of AdvanceSyn Toolkit]]
 1. Tutorials
     1. [[Writing an AdvanceSyn Model Specification (Type 1)]]
+    1. [[Simulating a Model]]
+    1. [[Performing One-Factor-At-A-Time (OFAT) Sensitivity Analysis]]
+    1. [[Merging Two Models into One Model]]
 1. [[List of Models in Repository]]
 1. List of Native Operations
     1. [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
