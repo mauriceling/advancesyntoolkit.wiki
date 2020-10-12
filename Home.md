@@ -14,6 +14,8 @@ Modelling and simulation play an increasing role in [Systems Science](https://en
 ## Citation
 If you use AdvanceSyn Toolkit in your work, please cite the following:
 
+Ling MHT. 2020. [AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.](https://github.com/mauriceling/mauriceling.github.io/wiki/AdvanceSyn-Toolkit%3A-An-Open-Source-Suite-for-Model-Development-and-Analysis-in-Biological-Engineering.) MOJ Proteomics & Bioinformatics 9(4):83‒86. DOI: [10.15406/mojpb.2020.09.0028](https://doi.org/10.15406/mojpb.2020.09.00286)
+
 ## License
 AdvanceSyn Toolkit is licensed under the Apache License, Version 2.0 (the "License") for **academic and not-for-profit use only**; commercial and/or for profit use(s) is/are **not** licensed under the License and requires a separate commercial license from the copyright owner (AdvanceSyn Private Limited); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
 
