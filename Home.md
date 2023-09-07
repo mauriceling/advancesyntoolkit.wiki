@@ -14,7 +14,7 @@ Modelling and simulation play an increasing role in [Systems Science](https://en
 ## Citation
 If you use AdvanceSyn Toolkit in your work, please cite the following:
 
-* Ling MHT. 2020. [AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.](https://github.com/mauriceling/mauriceling.github.io/wiki/AdvanceSyn-Toolkit-An-Open-Source-Suite-for-Model-Development-and-Analysis-in-Biological-Engineering.) MOJ Proteomics & Bioinformatics 9(4):83‒86. DOI: [10.15406/mojpb.2020.09.0028](https://doi.org/10.15406/mojpb.2020.09.00286)
+* Ling MHT. 2020. [AdvanceSyn Toolkit: An Open-Source Suite for Model Development and Analysis in Biological Engineering.](https://github.com/mauriceling/mauriceling.github.io/wiki/AdvanceSyn-Toolkit-An-Open-Source-Suite-for-Model-Development-and-Analysis-in-Biological-Engineering.) MOJ Proteomics & Bioinformatics 9(4):83‒86.
 
 If you use [[GSM-to-ASM]] in your work, please cite the following:
 
