@@ -1,8 +1,11 @@
 1. [UniKin1.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/UniKin1.modelspec)
 > Murthy, MV, Balan, D, Kamarudin, NJ, Wang, VCC, Tan, XT, Ramesh, A, Chew, SSM, Yablochkin, NV, Mathivanan, K, Ling, MHT. 2020. [UniKin1: A Universal, Non-Species-Specific Whole Cell Kinetic Model.](https://github.com/mauriceling/mauriceling.github.io/wiki/UniKin1-A-Universal,-Non-Species-Specific-Whole-Cell-Kinetic-Model.) Acta Scientific Microbiology 3(10): 04-08.
-1. [ecoJC20.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/ecoJC20.modelspec)
+2. [ecoJC20.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/ecoJC20.modelspec)
 > Cho, JL, Ling, MHT. 2021. [Adaptation of Whole Cell Kinetic Model Template, UniKin1, to Escherichia coli Whole Cell Kinetic Model, ecoJC20.](https://github.com/mauriceling/mauriceling.github.io/wiki/Adaptation-of-Whole-Cell-Kinetic-Model-Template%2C-UniKin1%2C-to-Escherichia-coli-Whole-Cell-Kinetic-Model%2C-ecoJC20.) EC Microbiology 17(2): 254-260.
-1. [pbmKZJ23.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/pbmKZJ23.modelspec)
+3. [pbmKZJ23.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/pbmKZJ23.modelspec)
 > Kwan, ZJ, Teo, W, Lum, AKY, Ng, SMH, Ling, MHT. 2024. [Ab Initio Whole Cell Kinetic Model of Stutzerimonas balearica DSM 6083 (pbmKZJ23)](https://github.com/mauriceling/mauriceling.github.io/wiki/Ab-Initio-Whole-Cell-Kinetic-Model-of-Stutzerimonas-balearica-DSM-6083-%28pbmKZJ23%29). Acta Scientific Microbiology 7(2): 28-31.
-1. [bbfMA24.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bbfMA24.modelspec)
+4. [bbfMA24.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bbfMA24.modelspec)
 > Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Le, MA, Wong, TBS, Lukianto, VR, Ling, MHT. 2025 [Ab Initio Whole Cell Kinetic Model of Bifidobacterium bifidum BGN4 (bbfMA24)](https://github.com/mauriceling/mauriceling.github.io/wiki/Ab-Initio-Whole-Cell-Kinetic-Model-of-Bifidobacterium-bifidum-BGN4-%28bbfMA24%29). Acta Scientific Nutritional Health 9(1): 42-45.
+5. [yliYKY24.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/yliYKY24.modelspec)
+6. [lacAS24.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/lacAS24.modelspec)
+7. [lfeTS24.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/lfeTS24.modelspec)
