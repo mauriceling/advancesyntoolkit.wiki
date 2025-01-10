@@ -10,6 +10,6 @@ For diagnostic purposes, it is common to use [[printASM]], [[readmodel]], and [[
 
 Once the ODE model is produced, we can simulate the model using [[runODE]] command. I can choose different sampling frequencies. For example, if I only want to sample every 20 time steps (given that time step is 0.1 interval, every 20 time steps means sampling at every 2 time intervals), I will use the following command
 
-python astools.py runODE --odefile=bbfMA24.py --sampling=20 --resultfile=result_bbfMA24.csv
+```python astools.py runODE --odefile=bbfMA24.py --sampling=20 --resultfile=result_bbfMA24.csv```
 
 Choosing a larger than 1 sampling frequency will reduce the size of the result file, which will be written out into the root folder.
