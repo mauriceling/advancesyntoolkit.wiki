@@ -1,4 +1,4 @@
-12. [bsuGR25.modelspe](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bsuGR25.modelspec)
+12. [bsuGR25.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bsuGR25.modelspec)
 >
 11. [bsuN33SS25.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bsuN33SS25.modelspec)
 >
