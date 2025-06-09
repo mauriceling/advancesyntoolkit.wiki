@@ -1,3 +1,9 @@
+12. [bsuGR25.modelspe](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bsuGR25.modelspec)
+>
+11. [bsuN33SS25.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bsuN33SS25.modelspec)
+>
+10. [bshSM25.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/bshSM25.modelspec)
+>
 9. [ecoMAL25.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/ecoMAL25.modelspec)
 > Wong, TBS, Le, MA, Arivazhagan, M, Senthilkumar, A, Yeo, KY, Saisudhanbabu, T, Lukianto, VR, Ling, MHT. 2025. [Ab Initio Whole Cell Kinetic Models of Escherichia coli BL21 (ebeTBSW25) and MG1655 (ecoMAL25)](https://github.com/mauriceling/mauriceling.github.io/wiki/Ab-Initio-Whole-Cell-Kinetic-Models-of-Escherichia-coli-BL21-%28ebeTBSW25%29-and-MG1655-%28ecoMAL25%29). Scholastic Medical Sciences 3(2): 01-04.
 8. [ebeTBSW25.modelspec](https://github.com/mauriceling/advancesyntoolkit/blob/master/models/asm/ebeTBSW25.modelspec)
