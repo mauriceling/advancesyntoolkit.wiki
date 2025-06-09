@@ -2,6 +2,6 @@
 
 [[Overview of AdvanceSyn Toolkit]]
 
-[[List of Models in Repository]]
+[[List of Kinetic Models in Repository]]
 
 [[Studies using AdvanceSyn Toolkit]]
