@@ -10,10 +10,7 @@ where `[option]` can be
 
 **For example:** 
 ```
-python astools.py runODE \
-    --odefile=glycolysis.py \
-    --sampling=500 \
-    --resultfile=oderesult.csv
+python astools.py runODE --odefile=glycolysis.py --sampling=500 --resultfile=oderesult.csv
 ```
 
 **Working example:**
