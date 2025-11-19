@@ -15,15 +15,7 @@ where `[option]` can be
 
 **For example:** 
 ```
-python genODE \
-    --modelfile=models/asm/glycolysis.modelspec \
-    --mtype=ASM \
-    --solver=RK4 \
-    --timestep=1 \
-    --endtime=21600 \
-    --lowerbound=0;0 \
-    --upperbound=1e-3;1e-3 \
-    --odefile=glycolysis.py
+python astools.py genODE --modelfile=models/asm/glycolysis.modelspec --mtype=ASM --solver=RK4 --timestep=1 --endtime=21600 --lowerbound=0;0 --upperbound=1e-3;1e-3 --odefile=glycolysis.py
 ```
 
 **Working example:**
