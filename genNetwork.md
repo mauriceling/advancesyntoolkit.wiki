@@ -10,10 +10,7 @@ where `[option]` can be
 
 **For example:** 
 ```
-python astools.py genNetwork \
-    --outfmt=SIF \
-    --modelfile=models/asm/glycolysis.modelspec;models/asm/ppp.modelspec \
-    --outputfile=glycolysis_ppp.sif
+python astools.py genNetwork --outfmt=SIF --modelfile=models/asm/glycolysis.modelspec;models/asm/ppp.modelspec --outputfile=glycolysis_ppp.sif
 ```
 
 **Working example:**
