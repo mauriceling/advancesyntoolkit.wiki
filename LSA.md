@@ -20,17 +20,7 @@ where `[option]` can be
 
 **For example:** 
 ```
-python genODE \
-    --modelfile=models/asm/glycolysis.modelspec \
-    --prefix=sen01 \
-    --mtype=ASM \
-    --multiple=100 \
-    --solver=RK4 \
-    --timestep=1 \
-    --endtime=21600 \
-    --cleanup=True \
-    --outfmt=reduced \
-    --resultfile=sensitivity_analysis.csv
+python astools.py LSA --modelfile=models/asm/glycolysis.modelspec --prefix=sen01 --mtype=ASM --multiple=100 --solver=RK4 --timestep=1 --endtime=21600 --cleanup=True --outfmt=reduced --resultfile=sensitivity_analysis.csv
 ```
 
 **Working example:**
