@@ -33,7 +33,7 @@ Unless required by applicable law or agreed to in writing, software distributed 
     1. [[Simulating a Model]]
     1. [[Performing One-Factor-At-A-Time (OFAT) Sensitivity Analysis]]
     1. [[Merging Two Models into One Model]]
-1. [[List of Models in Repository]]
+1. List of Models in Repository - Please see [KinModRe](https://github.com/mauriceling/kinmodre)
 1. List of Native Operations
     1. [[genMO]]: Read the AdvanceSyn model specification file(s) and generate an internal model objects (MO) file.
     1. [[genNetwork]]: Read the AdvanceSyn model specification file(s) and generate a network / reaction visualization file.
